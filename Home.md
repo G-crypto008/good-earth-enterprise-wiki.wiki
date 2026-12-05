@@ -1,4 +1,3 @@
-Welcome to the good-earth-enterprise-wiki wiki!
 # Good Earth Enterprise
 
 ![Angelo Llanera Ranille - Founder of Good Earth Enterprise](https://raw.githubusercontent.com/G-crypto008/good-earth-enterprise-wiki/main/gelo.jpg)
